@@ -1,0 +1,76 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AE Skeleton</title>
+  <link rel="stylesheet" href="../components/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <span id="extension-title" class="title">AE Skeleton</span>
+      <span id="env-badge" class="env-label">Checking...</span>
+    </header>
+
+    <main class="content">
+      <!-- Active After Effects Project -->
+      <section class="section">
+        <div class="section-header">
+          <h2 class="section-title">After Effects Project</h2>
+          <button id="refresh-btn" class="btn btn-sm" type="button">Refresh</button>
+        </div>
+        <div class="section-body">
+          <div id="project-name" class="project-name">Loading project...</div>
+          <div id="project-meta" class="muted"></div>
+          <div id="active-comp" class="meta-box hidden"></div>
+        </div>
+      </section>
+
+      <!-- Example ExtendScript Actions -->
+      <section class="section">
+        <div class="section-header">
+          <h2 class="section-title">Starter Actions</h2>
+        </div>
+        <div class="section-body stack">
+          <div class="field">
+            <label for="comp-name-input">Composition Name</label>
+            <input id="comp-name-input" type="text" value="Skeleton Comp" placeholder="Enter comp name" />
+          </div>
+          <div class="row">
+            <button id="create-comp-btn" class="btn btn-primary" type="button">Create 1080p Comp</button>
+            <button id="add-text-btn" class="btn" type="button">Add Text Layer</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Output / Debug Log (flexes to fill remaining panel height) -->
+      <section class="section section-grow">
+        <div class="section-header">
+          <h2 class="section-title">Output Log</h2>
+          <button id="clear-log-btn" class="btn btn-sm" type="button">Clear</button>
+        </div>
+        <div class="section-body section-body-grow">
+          <pre id="output-log" class="log-box">Ready.</pre>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="../CEP_4.x/CSInterface.js"></script>
+  <script src="../components/cepBridge.js"></script>
+  <script src="../components/app.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+

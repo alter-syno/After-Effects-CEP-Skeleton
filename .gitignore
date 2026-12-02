@@ -1,0 +1,15 @@
+# Build output & certificates
+dist/
+*.zxp
+*.p12
+zxp-staging/
+
+# Dependencies & logs
+node_modules/
+logs/
+*.log
+*.log.txt
+
+# OS files
+.DS_Store
+Thumbs.db
